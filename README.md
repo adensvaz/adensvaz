@@ -36,7 +36,6 @@ Three uncorrelated crypto futures strategies running on a decentralised exchange
 | **[parley](https://github.com/adensvaz/parley)** | Real time copilot for cold calls. Live objection rebuttals and coaching on a discreet overlay. A 13 service TypeScript monorepo with an Electron desktop app. |
 | **[meridian-underwriting](https://github.com/adensvaz/meridian-underwriting)** | Commercial real estate underwriting for the UAE, with a source behind every extracted value. |
 | **[rfp-tracker](https://github.com/adensvaz/rfp-tracker)** | Finds E-Rate procurement opportunities in USAC open data before competitors do. |
-| **[Pawssible](https://www.pawssible.ai/)** | Pet relocation planning from Dubai. Turns each country's import rules into a dated, sourced timeline. |
 | **[PTE Superior Trainer](https://main.d363jbdjvwp4wn.amplifyapp.com/#/practice)** | PTE Academic practice built around Australia's Superior English thresholds. |
 
 Currently building Moxcrew, a private project on how software agents hand work to each other and leave evidence a reviewer can check.

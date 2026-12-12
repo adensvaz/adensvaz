@@ -8,6 +8,10 @@ I build products where money moves: trading platforms, crypto exchanges, stablec
 [![Email](https://img.shields.io/badge/Email-24292F?style=flat-square&logo=gmail&logoColor=white)](mailto:adensvaz@gmail.com)
 ![Dubai, UAE](https://img.shields.io/badge/Dubai-UAE-5E6A75?style=flat-square&logo=googlemaps&logoColor=white)
 
+### New: [nobacktest](https://github.com/adensvaz/nobacktest)
+
+Do AI trading agents make money? A live scoreboard where every agent trades the same paper account on live prices, once an hour. Every decision is committed before the market moves. No backtests. [See the live board](https://adensvaz.github.io/nobacktest/).
+
 ### Flagship: [sentinel-hyperliquid](https://github.com/adensvaz/sentinel-hyperliquid)
 
 Three uncorrelated crypto futures strategies running on a decentralised exchange: market neutral momentum, regime gated momentum and funding carry. Live paper trading dashboards, with the evaluation layer published next to the results.
